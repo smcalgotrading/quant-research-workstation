@@ -12,7 +12,7 @@ The project is designed as a **research and validation environment**, not as a b
 > This repository is intended for portfolio, documentation, and selected non-sensitive research infrastructure disclosure.  
 > Private datasets, proprietary model artifacts, live execution modules, and production trading infrastructure are intentionally excluded.
 
-![Trading Rules and ML Studio](docs/screenshots/main-studio.png)
+![Trading Rules and ML Studio](images/main-studio.png)
 
 ---
 
@@ -361,61 +361,61 @@ The design keeps research stages explicit. Candidate ideas are generated, conver
 
 The main research interface brings together dataset loading, setup-combination search, rule mining, CatBoost training, time-series experiments, classic ML workflows, and forward-test access.
 
-![Trading Rules and ML Studio](docs/screenshots/main-studio.png)
+![Trading Rules and ML Studio](images/main-studio.png)
 
 ### Feature Metrics Selection
 
 The metrics-selection panel exposes timeframe-aware market-state features and categorical condition values used for rule discovery, filtering, setup-combination search, and later ML feature-group construction.
 
-![Feature Metrics Selection](docs/screenshots/metrics-h1.png)
+![Feature Metrics Selection](images/metrics-h1.png)
 
 ### Greedy Search Progress
 
 The greedy-search workflow evaluates candidate condition combinations incrementally and displays progress while setup candidates are being discovered.
 
-![Greedy Search Progress](docs/screenshots/greedy-search-progress.png)
+![Greedy Search Progress](images/greedy-search-progress.png)
 
 ### Genetic Setup Navigation
 
 The setup-navigation view compares generated buy and sell rules, including counts, directional percentages, mean reward behavior, and reward-distribution plots for discovered setup candidates.
 
-![Genetic Setup Navigation](docs/screenshots/genetic-setup-navigation.png)
+![Genetic Setup Navigation](images/genetic-setup-navigation.png)
 
 ### CatBoost Dashboard
 
 The CatBoost workspace supports classification, regression, and gate/regime workflows with configurable objectives, metrics, early stopping, split settings, CTR/quantization, sampling, bootstrap, and regularization controls.
 
-![CatBoost Dashboard](docs/screenshots/catboost-dashboard.png)
+![CatBoost Dashboard](images/catboost-dashboard.png)
 
 ### Time-Series Dashboard
 
 The Time-Series panel provides sequence-model controls for window size, horizon, stride, WFO splits, validation windows, architecture selection, hyperparameter sweeps, normalization, embedding options, and CUDA/GPU execution.
 
-![Time-Series Dashboard](docs/screenshots/time-series-dashboard.png)
+![Time-Series Dashboard](images/time-series-dashboard.png)
 
 ### Classic ML Dashboard
 
 The Classic ML workspace provides global search controls, model selection, scoring configuration, and model-family-specific settings for baseline and ensemble experimentation.
 
-![Classic ML Dashboard](docs/screenshots/classic-ml-dashboard.png)
+![Classic ML Dashboard](images/classic-ml-dashboard.png)
 
 ### Classic ML Model Controls
 
 Additional Classic ML controls expose detailed configuration for XGBoost, LightGBM, GradientBoosting, and SVM/SVR model families.
 
-![Classic ML Model Controls](docs/screenshots/classic-ml-models.png)
+![Classic ML Model Controls](images/classic-ml-models.png)
 
 ### Professional Forward Test Lab
 
 The Forward Test Lab is used for offline model evaluation, CSV-based forward testing, chart review, threshold configuration, diagnostics, reporting, and result export.
 
-![Professional Forward Test Lab](docs/screenshots/forward-test-lab.png)
+![Professional Forward Test Lab](images/forward-test-lab.png)
 
 ### Model Comparison Workspace
 
 The model-comparison view supports candidate ranking, configurable metrics, comparison equity curves, summary tables, and exportable model-selection results.
 
-![Model Comparison Workspace](docs/screenshots/model-compare.png)
+![Model Comparison Workspace](images/model-compare.png)
 
 ---
 
