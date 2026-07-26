@@ -1,0 +1,2 @@
+# No third-party dependencies.
+# Tkinter is part of standard desktop Python distributions.
