@@ -552,6 +552,17 @@ Related public portfolio repositories may include:
 
 ---
 
+## Public Demo
+
+A portfolio-safe, clean-room demonstration of the workstation interface is available in the [`demo/`](demo/) directory.
+
+The demo uses synthetic data and does not include private datasets, proprietary research logic, trained models, credentials, broker connectivity, or production execution components.
+
+[View demo documentation](demo/README.md)
+
+![Quant Research Workstation Public Demo](images/public-demo.png)
+
+---
 ## Risk Disclaimer
 
 Nothing in this repository is financial advice, investment advice, trading advice, or a guarantee of future performance.
